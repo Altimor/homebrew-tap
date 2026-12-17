@@ -1,6 +1,6 @@
 cask "flo-state" do
-  version "0.1.20"
-  sha256 "ba7a953d4efc357a5d2da91b925cc9cf03a067e86827b3cf940e9cc928ff2665"
+  version "0.1.21"
+  sha256 "afd42fd9c78fd3337dd750e7ff10176e301ea8c6b05e8d2aa77e93f9a824fefb"
 
   url "https://github.com/Altimor/flo-state/releases/download/v#{version}/FloState-#{version}.zip"
   name "Flo State"
